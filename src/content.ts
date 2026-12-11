@@ -267,10 +267,11 @@ export const images = {
 
 // ---------------------------------------------------------------------------------------------
 // TEMA SAZONAL — decoração de datas especiais (incluída na mensalidade).
-// Para ligar o Natal: SEASON = 'natal'. Para desligar: SEASON = null.
-// No build também dá para escolher sem mexer aqui: VITE_SEASON=natal npm run build
+// O Natal está LIGADO por padrão. Para desligar, troque a linha abaixo por:
+//   export const SEASON: 'natal' | null = null;
+// (ou, sem mexer no código, rode o build com VITE_SEASON=off)
 // ---------------------------------------------------------------------------------------------
-export const SEASON: 'natal' | null = (import.meta.env.VITE_SEASON as 'natal' | undefined) ?? null;
+export const SEASON: 'natal' | null = import.meta.env.VITE_SEASON === 'off' ? null : 'natal';
 
 export const natal = {
   bar: 'Boas festas! Comece 2027 com o Diagnóstico 360°.',

@@ -9,7 +9,7 @@
     "lint": "oxlint src",
     "preview": "vite preview",
     "build:file": "tsc -b && vite build --mode file",
-    "build:natal": "tsc -b && VITE_SEASON=natal vite build --outDir dist-natal"
+    "build:sem-tema": "tsc -b && VITE_SEASON=off vite build --outDir dist-sem-tema"
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "^5.3.1",
