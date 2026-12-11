@@ -1,0 +1,3 @@
+Coloque aqui as fotos do cliente e preencha `src` no objeto `images` de src/content.ts.
+Ex.: src: 'images/home-equipe.jpg'
+Tamanhos recomendados aparecem em cada mockup no site. Prefira JPG/WebP com até ~400 KB.
